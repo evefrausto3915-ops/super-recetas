@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPER RECETAS DE COCINA</title>
+    <style>
+        body {
+            background-color: #ffe4f2;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', sans-serif;
+            margin: 0;
+            text-align: center;
+            color: #4b2e83;
+        }
+
+        /* --- ENCABEZADO --- */
+        header {
+            background: linear-gradient(90deg, #d6b3f2, #f3c7f7);
+            padding: 25px 0;
+            color: white;
+            font-size: 2em;
+            font-weight: bold;
+            letter-spacing: 2px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #7a3eb1;
+            font-size: 3em;
+            margin-top: 40px;
+        }
+
+        h2 {
+            color: #a56cc1;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #4b2e83;
+            max-width: 800px;
+            margin: 20px auto;
+            line-height: 1.6;
+            font-size: 1.1em;
+        }
+
+        a {
+            color: #a56cc1;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #7a3eb1;
+            text-decoration: underline;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 12px;
+            margin: 15px;
+            box-shadow: 0 4px 8px rgba(122, 62, 177, 0.2);
+        }
+
+        iframe, video {
+            margin: 25px 10px;
+            width: 560px;
+            height: 315px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(165, 108, 193, 0.2);
+        }
+
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        /* --- BOTÓN PERSONALIZADO --- */
+        .boton-lila {
+            display: inline-block;
+            background-color: #b57edc;
+            color: white;
+            padding: 12px 24px;
+            margin: 20px 0;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .boton-lila:hover {
+            background-color: #9b59b6;
+            transform: scale(1.05);
+        }
+
+        /* --- PIE DE PÁGINA --- */
+        footer {
+            background: linear-gradient(90deg, #f3c7f7, #d6b3f2);
+            color: white;
+            padding: 15px;
+            margin-top: 40px;
+            font-size: 0.9em;
+        }
+.receta {
+    background-color: #f9e6ff; /* fondo lila muy claro */
+    border-radius: 15px;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 700px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(165, 108, 193, 0.2);
+}
+
+.receta h2 {
+    color: #7a3eb1;
+    text-align: center;
+    font-size: 2em;
+}
+
+.receta h3 {
+    color: #a56cc1;
+    margin-top: 20px;
+}
+
+.receta ul, .receta ol {
+    margin-left: 30px;
+    line-height: 1.8;
+}
+
+.receta li {
+    margin-bottom: 8px;
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        💜 SUPER RECETAS DE COCINA 💜
+    </header>
+
+    <!-- INTRODUCCIÓN -->
+    <h1>SUPER RECETAS DE COCINA</h1>
+    <h2>"El Santuario "</h2>
+
+    <p>
+        ¡Bienvenido a mi página web! Aquí aprenderás a cocinar de una manera más fructífera. 
+        
+    </p>
+
+    <!-- GALERÍA DE IMÁGENES -->
+    <h2>Nuestras recetas destacadas</h2>
+    <div class="galeria">
+        <img src="imagen1.jpg" alt="Receta 1">
+        <img src="imagen2.jpg" alt="Receta 2">
+        <img src="imagen3.jpg" alt="Receta 3">
+        <img src="imagen4.jpg" alt="Receta 4">
+    </div>
+
+    <p>
+        Cada una de estas recetas ha sido seleccionada cuidadosamente para ofrecerte lo mejor de este mundo ;) 
+        Puedes probar recetas vaqueras, bikers, animadas, lectoras, etc.
+    </p>
+
+    <!-- SECCIÓN DE VIDEOS -->
+    <h2>Videos de cocina paso a paso</h2>
+
+    <video width="500" controls>
+        <source src="video1.mp4" type="video/mp4">
+        Tu navegador no soporta video HTML5.
+    </video>
+
+    <video width="500" controls>
+        <source src="video2.mp4" type="video/mp4">
+        Tu navegador no soporta video HTML5.
+    </video>
+<section class="receta">
+    <h2>Tacos de Carne Asada</h2>
+
+    <h3>Ingredientes</h3>
+    <ul>
+        <li>500 g de carne de res (arrachera, sirloin, bistec, etc.)</li>
+        <li>8 tortillas de maíz</li>
+        <li>½ cebolla blanca, picada finamente</li>
+        <li>1 manojo pequeño de cilantro fresco, picado</li>
+        <li>1-2 limones</li>
+        <li>1 cucharadita de ajo en polvo</li>
+        <li>1 cucharadita de orégano seco</li>
+        <li>Sal y pimienta al gusto</li>
+        <li>1 cucharada de aceite de oliva</li>
+        <li>(Opcional) aguacate, salsa al gusto</li>
+    </ul>
+
+    <h3>Preparación</h3>
+    <ol>
+        <li>Marinar la carne: Coloca la carne en un recipiente, añade el ajo en polvo, orégano, sal, pimienta, jugo de un limón y el aceite de oliva. Mezcla bien y deja reposar al menos 30 minutos en refrigeración para que tome sabor.</li>
+        <li>Cocinar la carne: Asa la carne en un sartén o a la parrilla a fuego fuerte hasta que esté dorada y cocida a tu gusto. Retira del fuego y deja reposar unos minutos.</li>
+        <li>Picar la carne: Corta la carne en tiras o en cubos pequeños.</li>
+        <li>Calentar las tortillas: Calienta las tortillas en un comal o sartén para que estén suaves y listas para rellenar.</li>
+        <li>Montar los tacos: Sirve una porción de carne en cada tortilla. Agrega arriba cebolla picada, cilantro y, si gustas, un chorrito de jugo de limón.</li>
+        <li>Acompañar: Puedes agregar rodajas de aguacate o tu salsa favorita.</li>
+    </ol>
+</section>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        © 2025 SUPER RECETAS DE COCINA | Creado con amor, sabor y HTML 💖🍓
+    </footer>
+
+</body>
+</html>
